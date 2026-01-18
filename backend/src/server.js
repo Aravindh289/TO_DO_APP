@@ -4,7 +4,7 @@ import cors from 'cors';
 import express from 'express';
 
 import notesRouter from './routes/notesRoutes.js';
-import connectDB from './config/db.js';
+import { connectDB } from './config/db.js';
 import rateLimiter from './middleware/rateLimiter.js';
 
 const app = express();
